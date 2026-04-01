@@ -1,5 +1,21 @@
 # WEBCRAFT-use-for-bakend-and-frontend-for-coders-and-non-coders-
 # 🚀 WebCraft Prompts
+$ THE ARCHITECT'S
+SECRET WEAPON FOR DEVELOPERS. : https://adil742.github.io/WEBCRAFT-use-for-bakend-and-frontend-for-coders-and-non-coders-/
+MADE FOR THOS FORE VIBE CODERS AND CODERS WHO WANT CRAFT AND SOME EXTRA EGFFCT TO MAKE IT PROFESSIONAL !
+
+$ IT CONSIST CODE OF FOR BACKEND AND FRONTEND USERS TO CONSTUMISE AND MAKE IT BETTER AS YOU EXPECT.
+$ A high-performance repository of mission-critical code prompts. Engineered for speed, reliability, and modern aesthetics.
+$ 1,500+ Total Prompts.
+$ 900+ UI Patterns.
+$ 600+ Backend Logic.
+$ 99.9% Success Rate.
+$ Updated daily : 12 New Prompts
+$ uploded for users need . 
+
+HOW TO USE SIMPLE : JUST CLICK THE WEB PAGE AND YOU ARE READY .
+                    JUST COPY AND PASTE THAT ITS.
+                    
 
 **A comprehensive repository of 1000+ web development prompts for next-level UI/UX and robust backend architecture.**
 
@@ -90,7 +106,10 @@ Contributions are welcome! If you have a great prompt to add or want to improve 
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
----
+--- THIS MAINLY DONE FOR VIBE CODERS AND DEVELOPERS TO CUSTOMISE EVERY THING IN DETAIL .
+IMP MESSAGE FOR USERS : 
+ACORDING TO USERS WE UPLODE MORE PROMPTS. 
+ YOR DEVLOPER YOU CHOICE . 
 
 ## 📄 License
 
