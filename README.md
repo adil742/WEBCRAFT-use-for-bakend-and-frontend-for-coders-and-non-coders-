@@ -21,6 +21,29 @@
 
 **WebCraft** is built for developers and "vibe coders" who want to craft highly professional, customized digital experiences without reinventing the wheel. Whether you are building complex backend architectures or stunning, fluid frontend interfaces, WebCraft provides the foundational building blocks to elevate your project.
 
+---
+
+## 🖼️ Interface Showcase
+
+Get a feel for the clean, developer-centric interface of WebCraft.
+
+### Main Dashboard & Hero Section
+<div align="center">
+  <img src="image_0.png" alt="WebCraft Main Dashboard Screenshot" width="80%" style="border-radius: 8px;">
+</div>
+
+### Resource Grid View
+<div align="center">
+  <img src="image_1.png" alt="WebCraft Grid Resource View Screenshot" width="80%" style="border-radius: 8px;">
+</div>
+
+### Resource List View
+<div align="center">
+  <img src="image_2.png" alt="WebCraft List Resource View Screenshot" width="80%" style="border-radius: 8px;">
+</div>
+
+---
+
 ### 📊 By the Numbers
 * **1,500+** Total Prompts & Snippets
 * **900+** UI/UX Patterns
@@ -32,7 +55,7 @@
 
 ## 💡 How to Use
 
-It’s designed to be completely frictionless. 
+It’s designed to be completely frictionless.
 
 1. **Browse:** Open the [WebCraft Platform](https://adil742.github.io/WEBCRAFT-use-for-bakend-and-frontend-for-coders-and-non-coders-/).
 2. **Search:** Find the specific frontend component or backend logic you need.
@@ -79,3 +102,4 @@ If you want to run the WebCraft repository locally or contribute to the platform
    ```bash
    git clone [https://github.com/adil742/WEBCRAFT-use-for-bakend-and-frontend-for-coders-and-non-coders-.git](https://github.com/adil742/WEBCRAFT-use-for-bakend-and-frontend-for-coders-and-non-coders-.git)
    cd WEBCRAFT-use-for-bakend-and-frontend-for-coders-and-non-coders-
+    Built with ❤️ for the Web Development Community 
